@@ -1,4 +1,4 @@
-MirakTest 向けに作成されたプラグインの一覧です。追記は随時受け付けています。
+MirakTest 向けに作成されたプラグインの一覧です。追記は随時[Issue](https://github.com/ci7lus/MirakTest/issues)にて受け付けています。
 
 | 名前  | 概要 | 
 | --- | --- | 
