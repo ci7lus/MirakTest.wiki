@@ -7,4 +7,4 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [DPlayer](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-dplayer) | Saya プラグインと連携しコメントを表示                                                                  | 
 | [EPGStation](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-epgs) | [EPGStation](https://github.com/l3tnun/EPGStation) と連携し、録画番組を再生 | 
 | [Annict](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-annict) | [Annict](https://annict.com) と連携し、視聴中のアニメを記録 |
-| [ふたば☆ちゃんねるからコメントを取得](https://github.com/rokoucha/miraktest-futaba) | Saya プラグインと連携し、生まれたばかりの掲示板から投稿を取得してくるコメントプロバイダー |
+| [ふたば☆ちゃんねるからコメントを取得](https://github.com/rokoucha/miraktest-futaba) | 生まれたばかりの掲示板から投稿を取得してくるコメントプロバイダー |
