@@ -8,3 +8,4 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [EPGStation](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-epgs) | [EPGStation](https://github.com/l3tnun/EPGStation) と連携し、録画番組を再生 | 
 | [Annict](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-annict) | [Annict](https://annict.com) と連携し、視聴中のアニメを記録 |
 | [ふたば☆ちゃんねるからコメントを取得](https://github.com/rokoucha/miraktest-futaba) | 生まれたばかりの掲示板から投稿を取得してくるコメントプロバイダー |
+| [Miyou](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-miyou) | [search-future/miyou.tv](https://github.com/search-future/miyou.tv) の miteru と連携し、視聴中の録画に関するコメントを取得 |
