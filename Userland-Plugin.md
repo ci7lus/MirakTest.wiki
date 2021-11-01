@@ -9,3 +9,4 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [Annict](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-annict) | [Annict](https://annict.com) と連携し、視聴中のアニメを記録 |
 | [ふたば☆ちゃんねるからコメントを取得](https://github.com/rokoucha/miraktest-futaba) | 生まれたばかりの掲示板から投稿を取得してくるコメントプロバイダー |
 | [Miyou](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-miyou) | [search-future/miyou.tv](https://github.com/search-future/miyou.tv) の miteru と連携し、視聴中の録画に関するコメントを取得 |
+| [Nico](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-nico) | [ニコニコ実況](https://jk.nicovideo.jp) との連携を行うプラグイン（現在は録画のみ対応）過去ログは[ニコニコ実況 過去ログ API](https://jikkyo.tsukumijima.net/)から取得 |
