@@ -13,3 +13,4 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [Gyazo](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-gyazo) | スクリーンショットを [Gyazo](https://gyazo.com) にアップロードします。 |
 | [Twitter](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-twitter) | 視聴中の番組に関連するツイートを投稿します。 |
 | [Local](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-local) | ローカルファイルの再生を行うプラグインです。 |
+| [rmcn](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-rmcn) | リモコン用のWebSocketが生えます |
