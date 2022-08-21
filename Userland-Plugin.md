@@ -14,3 +14,4 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [Twitter](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-twitter) | 視聴中の番組に関連するツイートを投稿します。 |
 | [Local](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-local) | ローカルファイルの再生を行うプラグインです。 |
 | [rmcn](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-rmcn) | リモコン用のWebSocketが生えます |
+| [GoogleDrive](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-gdrive) | Google Drive上の動画ファイルの再生を行うためのプラグイン |
