@@ -5,7 +5,7 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [Discord RPC](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-drpc) | Discord に番組情報を連携表示するプラグイン | 
 | [Saya](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-saya) | [SlashNephy/Saya](https://github.com/SlashNephy/Saya) と連携し、視聴中のサービスに関するコメントを取得 | 
 | [DPlayer](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-dplayer) | Saya プラグインと連携しコメントを表示                                                                  | 
-| [EPGStation](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-epgs) | [EPGStation](https://github.com/l3tnun/EPGStation) と連携し、録画番組を再生 | 
+| [EPGStation](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-epgs) | [EPGStation](https://github.com/l3tnun/EPGStation)(v2) と連携し、録画番組を再生 | 
 | [Annict](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-annict) | [Annict](https://annict.com) と連携し、視聴中のアニメを記録 |
 | [ふたば☆ちゃんねるからコメントを取得](https://github.com/rokoucha/miraktest-futaba) | 生まれたばかりの掲示板から投稿を取得してくるコメントプロバイダー |
 | [Miyou](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-miyou) | [search-future/miyou.tv](https://github.com/search-future/miyou.tv) の miteru と連携し、視聴中の録画に関するコメントを取得 |
