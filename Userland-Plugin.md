@@ -8,8 +8,8 @@ MirakTest 向けに作成されたプラグインの一覧です。追記は随�
 | [EPGStation](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-epgs) | [EPGStation](https://github.com/l3tnun/EPGStation)(v2) と連携し、録画番組を再生 | 
 | [Annict](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-annict) | [Annict](https://annict.com) と連携し、視聴中のアニメを記録 |
 | [ふたば☆ちゃんねるからコメントを取得](https://github.com/rokoucha/miraktest-futaba) | 生まれたばかりの掲示板から投稿を取得してくるコメントプロバイダー |
-| [Miyou](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-miyou) | [search-future/miyou.tv](https://github.com/search-future/miyou.tv) の miteru と連携し、視聴中の録画に関するコメントを取得 |
-| [Nico](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-nico) | [ニコニコ実況](https://jk.nicovideo.jp)との連携を行うプラグイン。過去ログは[ニコニコ実況 過去ログ API](https://jikkyo.tsukumijima.net/)から取得 |
+| [Miyou](https://github.com/ci7lus/miraktest-plugins/blob/master/src/miraktest-miyou) | [search-future/miyou.tv](https://github.com/search-future/miyou.tv) の miteru から視聴中の録画に関するコメントを取得 |
+| [Nico](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-nico) | [ニコニコ実況](https://jk.nicovideo.jp)からコメントを取得するプラグイン。過去ログは[ニコニコ実況 過去ログ API](https://jikkyo.tsukumijima.net/)から取得 |
 | [Gyazo](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-gyazo) | スクリーンショットを [Gyazo](https://gyazo.com) にアップロードします。 |
 | [Twitter](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-twitter) | 視聴中の番組に関連するツイートを投稿します。 |
 | [Local](https://github.com/ci7lus/miraktest-plugins/tree/master/src/miraktest-local) | ローカルファイルの再生を行うプラグインです。 |
